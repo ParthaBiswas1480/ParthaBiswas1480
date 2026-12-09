@@ -1,7 +1,3 @@
-## Hi there 👋
-
-<!--
-**ParthaBiswas1480/ParthaBiswas1480** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 # Partha Biswas
 
 ### Java | Spring Boot | REST APIs | PostgreSQL
